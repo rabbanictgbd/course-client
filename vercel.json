@@ -1,0 +1,9 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://course-server-nine-liard.vercel.app/api/:path*"
+    }
+  ]
+}
